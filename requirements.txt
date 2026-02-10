@@ -1,5 +1,7 @@
-streamlit==1.28.0
-neo4j==5.14.0
-python-dotenv==1.0.0
-pandas==2.1.0
-pyvis==0.3.2
+streamlit
+neo4j
+python-dotenv
+pandas
+pyvis
+openai
+anthropic
